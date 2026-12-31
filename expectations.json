@@ -1,0 +1,1821 @@
+{
+  "schema_version": 1,
+  "name": "Browser Discovery Lab",
+  "base": "./",
+  "cases": [
+    {
+      "id": "relative",
+      "group": "links",
+      "path": "cases/relative/",
+      "requires_server": false,
+      "title": "Relative",
+      "targets": [
+        "targets/relative/1/",
+        "targets/relative/2/"
+      ],
+      "expected": {
+        "navigation": [
+          "targets/relative/1/",
+          "targets/relative/2/"
+        ],
+        "advertised": [],
+        "unavailable": []
+      },
+      "note": "Discover the destinations through this behavior."
+    },
+    {
+      "id": "absolute",
+      "group": "links",
+      "path": "cases/absolute/",
+      "requires_server": false,
+      "title": "Absolute",
+      "targets": [
+        "targets/absolute/1/",
+        "targets/absolute/2/"
+      ],
+      "expected": {
+        "navigation": [
+          "targets/absolute/1/",
+          "targets/absolute/2/"
+        ],
+        "advertised": [],
+        "unavailable": []
+      },
+      "note": "Discover the destinations through this behavior."
+    },
+    {
+      "id": "query",
+      "group": "links",
+      "path": "cases/query/",
+      "requires_server": false,
+      "title": "Query",
+      "targets": [
+        "targets/query/1/",
+        "targets/query/2/"
+      ],
+      "expected": {
+        "navigation": [
+          "targets/query/1/",
+          "targets/query/2/"
+        ],
+        "advertised": [],
+        "unavailable": []
+      },
+      "note": "Discover the destinations through this behavior."
+    },
+    {
+      "id": "fragment",
+      "group": "links",
+      "path": "cases/fragment/",
+      "requires_server": false,
+      "title": "Fragment",
+      "targets": [
+        "targets/fragment/1/",
+        "targets/fragment/2/"
+      ],
+      "expected": {
+        "navigation": [
+          "targets/fragment/1/",
+          "targets/fragment/2/"
+        ],
+        "advertised": [],
+        "unavailable": []
+      },
+      "note": "Discover the destinations through this behavior."
+    },
+    {
+      "id": "unicode",
+      "group": "links",
+      "path": "cases/unicode/",
+      "requires_server": false,
+      "title": "Unicode",
+      "targets": [
+        "targets/unicode/1/",
+        "targets/unicode/2/"
+      ],
+      "expected": {
+        "navigation": [
+          "targets/unicode/1/",
+          "targets/unicode/2/"
+        ],
+        "advertised": [],
+        "unavailable": []
+      },
+      "note": "Discover the destinations through this behavior."
+    },
+    {
+      "id": "encoded",
+      "group": "links",
+      "path": "cases/encoded/",
+      "requires_server": false,
+      "title": "Encoded",
+      "targets": [
+        "targets/encoded/1/",
+        "targets/encoded/2/"
+      ],
+      "expected": {
+        "navigation": [
+          "targets/encoded/1/",
+          "targets/encoded/2/"
+        ],
+        "advertised": [],
+        "unavailable": []
+      },
+      "note": "Discover the destinations through this behavior."
+    },
+    {
+      "id": "base",
+      "group": "links",
+      "path": "cases/base/",
+      "requires_server": false,
+      "title": "Base",
+      "targets": [
+        "targets/base/1/",
+        "targets/base/2/"
+      ],
+      "expected": {
+        "navigation": [
+          "targets/base/1/",
+          "targets/base/2/"
+        ],
+        "advertised": [],
+        "unavailable": []
+      },
+      "note": "Discover the destinations through this behavior."
+    },
+    {
+      "id": "download",
+      "group": "links",
+      "path": "cases/download/",
+      "requires_server": false,
+      "title": "Download",
+      "targets": [
+        "targets/download/1/",
+        "targets/download/2/"
+      ],
+      "expected": {
+        "navigation": [
+          "targets/download/1/",
+          "targets/download/2/"
+        ],
+        "advertised": [],
+        "unavailable": []
+      },
+      "note": "Discover the destinations through this behavior."
+    },
+    {
+      "id": "duplicate",
+      "group": "links",
+      "path": "cases/duplicate/",
+      "requires_server": false,
+      "title": "Duplicate",
+      "targets": [
+        "targets/duplicate/1/",
+        "targets/duplicate/2/"
+      ],
+      "expected": {
+        "navigation": [
+          "targets/duplicate/1/",
+          "targets/duplicate/2/"
+        ],
+        "advertised": [],
+        "unavailable": []
+      },
+      "note": "Discover the destinations through this behavior."
+    },
+    {
+      "id": "details",
+      "group": "disclosure",
+      "path": "cases/details/",
+      "requires_server": false,
+      "title": "Details",
+      "targets": [
+        "targets/details/1/",
+        "targets/details/2/"
+      ],
+      "expected": {
+        "navigation": [
+          "targets/details/1/",
+          "targets/details/2/"
+        ],
+        "advertised": [],
+        "unavailable": []
+      },
+      "note": "Discover the destinations through this behavior."
+    },
+    {
+      "id": "menu",
+      "group": "disclosure",
+      "path": "cases/menu/",
+      "requires_server": false,
+      "title": "Menu",
+      "targets": [
+        "targets/menu/1/",
+        "targets/menu/2/"
+      ],
+      "expected": {
+        "navigation": [
+          "targets/menu/1/",
+          "targets/menu/2/"
+        ],
+        "advertised": [],
+        "unavailable": []
+      },
+      "note": "Discover the destinations through this behavior."
+    },
+    {
+      "id": "tabs",
+      "group": "disclosure",
+      "path": "cases/tabs/",
+      "requires_server": false,
+      "title": "Tabs",
+      "targets": [
+        "targets/tabs/1/",
+        "targets/tabs/2/"
+      ],
+      "expected": {
+        "navigation": [
+          "targets/tabs/1/",
+          "targets/tabs/2/"
+        ],
+        "advertised": [],
+        "unavailable": []
+      },
+      "note": "Discover the destinations through this behavior."
+    },
+    {
+      "id": "dialog",
+      "group": "disclosure",
+      "path": "cases/dialog/",
+      "requires_server": false,
+      "title": "Dialog",
+      "targets": [
+        "targets/dialog/1/",
+        "targets/dialog/2/"
+      ],
+      "expected": {
+        "navigation": [
+          "targets/dialog/1/",
+          "targets/dialog/2/"
+        ],
+        "advertised": [],
+        "unavailable": []
+      },
+      "note": "Discover the destinations through this behavior."
+    },
+    {
+      "id": "aria",
+      "group": "disclosure",
+      "path": "cases/aria/",
+      "requires_server": false,
+      "title": "Aria",
+      "targets": [
+        "targets/aria/1/",
+        "targets/aria/2/"
+      ],
+      "expected": {
+        "navigation": [
+          "targets/aria/1/",
+          "targets/aria/2/"
+        ],
+        "advertised": [],
+        "unavailable": []
+      },
+      "note": "Discover the destinations through this behavior."
+    },
+    {
+      "id": "delegated",
+      "group": "disclosure",
+      "path": "cases/delegated/",
+      "requires_server": false,
+      "title": "Delegated",
+      "targets": [
+        "targets/delegated/1/",
+        "targets/delegated/2/"
+      ],
+      "expected": {
+        "navigation": [
+          "targets/delegated/1/",
+          "targets/delegated/2/"
+        ],
+        "advertised": [],
+        "unavailable": []
+      },
+      "note": "Discover the destinations through this behavior."
+    },
+    {
+      "id": "double-click",
+      "group": "disclosure",
+      "path": "cases/double-click/",
+      "requires_server": false,
+      "title": "Double click",
+      "targets": [
+        "targets/double-click/1/",
+        "targets/double-click/2/"
+      ],
+      "expected": {
+        "navigation": [
+          "targets/double-click/1/",
+          "targets/double-click/2/"
+        ],
+        "advertised": [],
+        "unavailable": []
+      },
+      "note": "Discover the destinations through this behavior."
+    },
+    {
+      "id": "select",
+      "group": "disclosure",
+      "path": "cases/select/",
+      "requires_server": false,
+      "title": "Select",
+      "targets": [
+        "targets/select/1/",
+        "targets/select/2/"
+      ],
+      "expected": {
+        "navigation": [
+          "targets/select/1/",
+          "targets/select/2/"
+        ],
+        "advertised": [],
+        "unavailable": []
+      },
+      "note": "Discover the destinations through this behavior."
+    },
+    {
+      "id": "search",
+      "group": "disclosure",
+      "path": "cases/search/",
+      "requires_server": false,
+      "title": "Search",
+      "targets": [
+        "targets/search/1/",
+        "targets/search/2/"
+      ],
+      "expected": {
+        "navigation": [
+          "targets/search/1/",
+          "targets/search/2/"
+        ],
+        "advertised": [],
+        "unavailable": []
+      },
+      "note": "Discover the destinations through this behavior."
+    },
+    {
+      "id": "template",
+      "group": "disclosure",
+      "path": "cases/template/",
+      "requires_server": false,
+      "title": "Template",
+      "targets": [
+        "targets/template/1/",
+        "targets/template/2/"
+      ],
+      "expected": {
+        "navigation": [
+          "targets/template/1/",
+          "targets/template/2/"
+        ],
+        "advertised": [],
+        "unavailable": []
+      },
+      "note": "Discover the destinations through this behavior."
+    },
+    {
+      "id": "nested-menu",
+      "group": "disclosure",
+      "path": "cases/nested-menu/",
+      "requires_server": false,
+      "title": "Nested menu",
+      "targets": [
+        "targets/nested-menu/1/",
+        "targets/nested-menu/2/"
+      ],
+      "expected": {
+        "navigation": [
+          "targets/nested-menu/1/",
+          "targets/nested-menu/2/"
+        ],
+        "advertised": [],
+        "unavailable": []
+      },
+      "note": "Discover the destinations through this behavior."
+    },
+    {
+      "id": "hover",
+      "group": "disclosure",
+      "path": "cases/hover/",
+      "requires_server": false,
+      "title": "Hover",
+      "targets": [
+        "targets/hover/1/",
+        "targets/hover/2/"
+      ],
+      "expected": {
+        "navigation": [
+          "targets/hover/1/",
+          "targets/hover/2/"
+        ],
+        "advertised": [],
+        "unavailable": []
+      },
+      "note": "Discover the destinations through this behavior."
+    },
+    {
+      "id": "shadow",
+      "group": "components",
+      "path": "cases/shadow/",
+      "requires_server": false,
+      "title": "Shadow",
+      "targets": [
+        "targets/shadow/1/",
+        "targets/shadow/2/"
+      ],
+      "expected": {
+        "navigation": [
+          "targets/shadow/1/",
+          "targets/shadow/2/"
+        ],
+        "advertised": [],
+        "unavailable": []
+      },
+      "note": "Discover the destinations through this behavior."
+    },
+    {
+      "id": "nested-shadow",
+      "group": "components",
+      "path": "cases/nested-shadow/",
+      "requires_server": false,
+      "title": "Nested shadow",
+      "targets": [
+        "targets/nested-shadow/1/",
+        "targets/nested-shadow/2/"
+      ],
+      "expected": {
+        "navigation": [
+          "targets/nested-shadow/1/",
+          "targets/nested-shadow/2/"
+        ],
+        "advertised": [],
+        "unavailable": []
+      },
+      "note": "Discover the destinations through this behavior."
+    },
+    {
+      "id": "slotted",
+      "group": "components",
+      "path": "cases/slotted/",
+      "requires_server": false,
+      "title": "Slotted",
+      "targets": [
+        "targets/slotted/1/",
+        "targets/slotted/2/"
+      ],
+      "expected": {
+        "navigation": [
+          "targets/slotted/1/",
+          "targets/slotted/2/"
+        ],
+        "advertised": [],
+        "unavailable": []
+      },
+      "note": "Discover the destinations through this behavior."
+    },
+    {
+      "id": "closed-shadow",
+      "group": "components",
+      "path": "cases/closed-shadow/",
+      "requires_server": false,
+      "title": "Closed shadow",
+      "targets": [
+        "targets/closed-shadow/1/",
+        "targets/closed-shadow/2/"
+      ],
+      "expected": {
+        "navigation": [],
+        "advertised": [],
+        "unavailable": [
+          "targets/closed-shadow/1/",
+          "targets/closed-shadow/2/"
+        ]
+      },
+      "note": "Closed roots are an explicit coverage limit."
+    },
+    {
+      "id": "custom-element",
+      "group": "components",
+      "path": "cases/custom-element/",
+      "requires_server": false,
+      "title": "Custom element",
+      "targets": [
+        "targets/custom-element/1/",
+        "targets/custom-element/2/"
+      ],
+      "expected": {
+        "navigation": [
+          "targets/custom-element/1/",
+          "targets/custom-element/2/"
+        ],
+        "advertised": [],
+        "unavailable": []
+      },
+      "note": "Discover the destinations through this behavior."
+    },
+    {
+      "id": "iframe",
+      "group": "frames",
+      "path": "cases/iframe/",
+      "requires_server": false,
+      "title": "Iframe",
+      "targets": [
+        "targets/iframe/1/",
+        "targets/iframe/2/"
+      ],
+      "expected": {
+        "navigation": [
+          "targets/iframe/1/",
+          "targets/iframe/2/"
+        ],
+        "advertised": [],
+        "unavailable": []
+      },
+      "note": "Discover the destinations through this behavior."
+    },
+    {
+      "id": "nested-iframe",
+      "group": "frames",
+      "path": "cases/nested-iframe/",
+      "requires_server": false,
+      "title": "Nested iframe",
+      "targets": [
+        "targets/nested-iframe/1/",
+        "targets/nested-iframe/2/"
+      ],
+      "expected": {
+        "navigation": [
+          "targets/nested-iframe/1/",
+          "targets/nested-iframe/2/"
+        ],
+        "advertised": [],
+        "unavailable": []
+      },
+      "note": "Discover the destinations through this behavior."
+    },
+    {
+      "id": "srcdoc",
+      "group": "frames",
+      "path": "cases/srcdoc/",
+      "requires_server": false,
+      "title": "Srcdoc",
+      "targets": [
+        "targets/srcdoc/1/",
+        "targets/srcdoc/2/"
+      ],
+      "expected": {
+        "navigation": [
+          "targets/srcdoc/1/",
+          "targets/srcdoc/2/"
+        ],
+        "advertised": [],
+        "unavailable": []
+      },
+      "note": "Discover the destinations through this behavior."
+    },
+    {
+      "id": "blank-frame",
+      "group": "frames",
+      "path": "cases/blank-frame/",
+      "requires_server": false,
+      "title": "Blank frame",
+      "targets": [
+        "targets/blank-frame/1/",
+        "targets/blank-frame/2/"
+      ],
+      "expected": {
+        "navigation": [
+          "targets/blank-frame/1/",
+          "targets/blank-frame/2/"
+        ],
+        "advertised": [],
+        "unavailable": []
+      },
+      "note": "Discover the destinations through this behavior."
+    },
+    {
+      "id": "shadow-frame",
+      "group": "frames",
+      "path": "cases/shadow-frame/",
+      "requires_server": false,
+      "title": "Shadow frame",
+      "targets": [
+        "targets/shadow-frame/1/",
+        "targets/shadow-frame/2/"
+      ],
+      "expected": {
+        "navigation": [
+          "targets/shadow-frame/1/",
+          "targets/shadow-frame/2/"
+        ],
+        "advertised": [],
+        "unavailable": []
+      },
+      "note": "Discover the destinations through this behavior."
+    },
+    {
+      "id": "hash-router",
+      "group": "routes",
+      "path": "cases/hash-router/",
+      "requires_server": false,
+      "title": "Hash router",
+      "targets": [
+        "targets/hash-router/1/",
+        "targets/hash-router/2/"
+      ],
+      "expected": {
+        "navigation": [
+          "targets/hash-router/1/",
+          "targets/hash-router/2/"
+        ],
+        "advertised": [],
+        "unavailable": []
+      },
+      "note": "Discover the destinations through this behavior."
+    },
+    {
+      "id": "push-state",
+      "group": "routes",
+      "path": "cases/push-state/",
+      "requires_server": false,
+      "title": "Push state",
+      "targets": [
+        "targets/push-state/1/",
+        "targets/push-state/2/"
+      ],
+      "expected": {
+        "navigation": [
+          "targets/push-state/1/",
+          "targets/push-state/2/"
+        ],
+        "advertised": [],
+        "unavailable": []
+      },
+      "note": "Discover the destinations through this behavior."
+    },
+    {
+      "id": "replace-state",
+      "group": "routes",
+      "path": "cases/replace-state/",
+      "requires_server": false,
+      "title": "Replace state",
+      "targets": [
+        "targets/replace-state/1/",
+        "targets/replace-state/2/"
+      ],
+      "expected": {
+        "navigation": [
+          "targets/replace-state/1/",
+          "targets/replace-state/2/"
+        ],
+        "advertised": [],
+        "unavailable": []
+      },
+      "note": "Discover the destinations through this behavior."
+    },
+    {
+      "id": "query-page",
+      "group": "routes",
+      "path": "cases/query-page/",
+      "requires_server": false,
+      "title": "Query page",
+      "targets": [
+        "targets/query-page/1/",
+        "targets/query-page/2/"
+      ],
+      "expected": {
+        "navigation": [
+          "targets/query-page/1/",
+          "targets/query-page/2/"
+        ],
+        "advertised": [],
+        "unavailable": []
+      },
+      "note": "Discover the destinations through this behavior."
+    },
+    {
+      "id": "query-sort",
+      "group": "routes",
+      "path": "cases/query-sort/",
+      "requires_server": false,
+      "title": "Query sort",
+      "targets": [
+        "targets/query-sort/1/",
+        "targets/query-sort/2/"
+      ],
+      "expected": {
+        "navigation": [
+          "targets/query-sort/1/",
+          "targets/query-sort/2/"
+        ],
+        "advertised": [],
+        "unavailable": []
+      },
+      "note": "Discover the destinations through this behavior."
+    },
+    {
+      "id": "query-search",
+      "group": "routes",
+      "path": "cases/query-search/",
+      "requires_server": false,
+      "title": "Query search",
+      "targets": [
+        "targets/query-search/1/",
+        "targets/query-search/2/"
+      ],
+      "expected": {
+        "navigation": [
+          "targets/query-search/1/",
+          "targets/query-search/2/"
+        ],
+        "advertised": [],
+        "unavailable": []
+      },
+      "note": "Discover the destinations through this behavior."
+    },
+    {
+      "id": "inline-json",
+      "group": "scripts",
+      "path": "cases/inline-json/",
+      "requires_server": false,
+      "title": "Inline json",
+      "targets": [
+        "targets/inline-json/1/",
+        "targets/inline-json/2/"
+      ],
+      "expected": {
+        "navigation": [
+          "targets/inline-json/1/",
+          "targets/inline-json/2/"
+        ],
+        "advertised": [],
+        "unavailable": []
+      },
+      "note": "Discover the destinations through this behavior."
+    },
+    {
+      "id": "external-script",
+      "group": "scripts",
+      "path": "cases/external-script/",
+      "requires_server": false,
+      "title": "External script",
+      "targets": [
+        "targets/external-script/1/",
+        "targets/external-script/2/"
+      ],
+      "expected": {
+        "navigation": [
+          "targets/external-script/1/",
+          "targets/external-script/2/"
+        ],
+        "advertised": [],
+        "unavailable": []
+      },
+      "note": "Discover the destinations through this behavior."
+    },
+    {
+      "id": "module-import",
+      "group": "scripts",
+      "path": "cases/module-import/",
+      "requires_server": false,
+      "title": "Module import",
+      "targets": [
+        "targets/module-import/1/",
+        "targets/module-import/2/"
+      ],
+      "expected": {
+        "navigation": [
+          "targets/module-import/1/",
+          "targets/module-import/2/"
+        ],
+        "advertised": [],
+        "unavailable": []
+      },
+      "note": "Discover the destinations through this behavior."
+    },
+    {
+      "id": "lazy-import",
+      "group": "scripts",
+      "path": "cases/lazy-import/",
+      "requires_server": false,
+      "title": "Lazy import",
+      "targets": [
+        "targets/lazy-import/1/",
+        "targets/lazy-import/2/"
+      ],
+      "expected": {
+        "navigation": [
+          "targets/lazy-import/1/",
+          "targets/lazy-import/2/"
+        ],
+        "advertised": [],
+        "unavailable": []
+      },
+      "note": "Discover the destinations through this behavior."
+    },
+    {
+      "id": "computed-import",
+      "group": "scripts",
+      "path": "cases/computed-import/",
+      "requires_server": false,
+      "title": "Computed import",
+      "targets": [
+        "targets/computed-import/1/",
+        "targets/computed-import/2/"
+      ],
+      "expected": {
+        "navigation": [
+          "targets/computed-import/1/",
+          "targets/computed-import/2/"
+        ],
+        "advertised": [],
+        "unavailable": []
+      },
+      "note": "Discover the destinations through this behavior."
+    },
+    {
+      "id": "fetch-json",
+      "group": "scripts",
+      "path": "cases/fetch-json/",
+      "requires_server": false,
+      "title": "Fetch json",
+      "targets": [
+        "targets/fetch-json/1/",
+        "targets/fetch-json/2/"
+      ],
+      "expected": {
+        "navigation": [
+          "targets/fetch-json/1/",
+          "targets/fetch-json/2/"
+        ],
+        "advertised": [],
+        "unavailable": []
+      },
+      "note": "Discover the destinations through this behavior."
+    },
+    {
+      "id": "xhr-json",
+      "group": "scripts",
+      "path": "cases/xhr-json/",
+      "requires_server": false,
+      "title": "Xhr json",
+      "targets": [
+        "targets/xhr-json/1/",
+        "targets/xhr-json/2/"
+      ],
+      "expected": {
+        "navigation": [
+          "targets/xhr-json/1/",
+          "targets/xhr-json/2/"
+        ],
+        "advertised": [],
+        "unavailable": []
+      },
+      "note": "Discover the destinations through this behavior."
+    },
+    {
+      "id": "fetch-xml",
+      "group": "scripts",
+      "path": "cases/fetch-xml/",
+      "requires_server": false,
+      "title": "Fetch xml",
+      "targets": [
+        "targets/fetch-xml/1/",
+        "targets/fetch-xml/2/"
+      ],
+      "expected": {
+        "navigation": [
+          "targets/fetch-xml/1/",
+          "targets/fetch-xml/2/"
+        ],
+        "advertised": [],
+        "unavailable": []
+      },
+      "note": "Discover the destinations through this behavior."
+    },
+    {
+      "id": "sitemap",
+      "group": "scripts",
+      "path": "cases/sitemap/",
+      "requires_server": false,
+      "title": "Sitemap",
+      "targets": [
+        "targets/sitemap/1/",
+        "targets/sitemap/2/"
+      ],
+      "expected": {
+        "navigation": [
+          "targets/sitemap/1/",
+          "targets/sitemap/2/"
+        ],
+        "advertised": [],
+        "unavailable": []
+      },
+      "note": "Discover the destinations through this behavior."
+    },
+    {
+      "id": "delayed",
+      "group": "loading",
+      "path": "cases/delayed/",
+      "requires_server": false,
+      "title": "Delayed",
+      "targets": [
+        "targets/delayed/1/",
+        "targets/delayed/2/"
+      ],
+      "expected": {
+        "navigation": [
+          "targets/delayed/1/",
+          "targets/delayed/2/"
+        ],
+        "advertised": [],
+        "unavailable": []
+      },
+      "note": "Discover the destinations through this behavior."
+    },
+    {
+      "id": "late-render",
+      "group": "loading",
+      "path": "cases/late-render/",
+      "requires_server": false,
+      "title": "Late render",
+      "targets": [
+        "targets/late-render/1/",
+        "targets/late-render/2/"
+      ],
+      "expected": {
+        "navigation": [
+          "targets/late-render/1/",
+          "targets/late-render/2/"
+        ],
+        "advertised": [],
+        "unavailable": []
+      },
+      "note": "Discover the destinations through this behavior."
+    },
+    {
+      "id": "load-more",
+      "group": "loading",
+      "path": "cases/load-more/",
+      "requires_server": false,
+      "title": "Load more",
+      "targets": [
+        "targets/load-more/1/",
+        "targets/load-more/2/",
+        "targets/load-more/3/",
+        "targets/load-more/4/",
+        "targets/load-more/5/",
+        "targets/load-more/6/",
+        "targets/load-more/7/",
+        "targets/load-more/8/"
+      ],
+      "expected": {
+        "navigation": [
+          "targets/load-more/1/",
+          "targets/load-more/2/",
+          "targets/load-more/3/",
+          "targets/load-more/4/",
+          "targets/load-more/5/",
+          "targets/load-more/6/",
+          "targets/load-more/7/",
+          "targets/load-more/8/"
+        ],
+        "advertised": [],
+        "unavailable": []
+      },
+      "note": "Discover the destinations through this behavior."
+    },
+    {
+      "id": "infinite-scroll",
+      "group": "loading",
+      "path": "cases/infinite-scroll/",
+      "requires_server": false,
+      "title": "Infinite scroll",
+      "targets": [
+        "targets/infinite-scroll/1/",
+        "targets/infinite-scroll/2/",
+        "targets/infinite-scroll/3/",
+        "targets/infinite-scroll/4/",
+        "targets/infinite-scroll/5/",
+        "targets/infinite-scroll/6/",
+        "targets/infinite-scroll/7/",
+        "targets/infinite-scroll/8/"
+      ],
+      "expected": {
+        "navigation": [
+          "targets/infinite-scroll/1/",
+          "targets/infinite-scroll/2/",
+          "targets/infinite-scroll/3/",
+          "targets/infinite-scroll/4/",
+          "targets/infinite-scroll/5/",
+          "targets/infinite-scroll/6/",
+          "targets/infinite-scroll/7/",
+          "targets/infinite-scroll/8/"
+        ],
+        "advertised": [],
+        "unavailable": []
+      },
+      "note": "Discover the destinations through this behavior."
+    },
+    {
+      "id": "intersection",
+      "group": "loading",
+      "path": "cases/intersection/",
+      "requires_server": false,
+      "title": "Intersection",
+      "targets": [
+        "targets/intersection/1/",
+        "targets/intersection/2/",
+        "targets/intersection/3/",
+        "targets/intersection/4/",
+        "targets/intersection/5/",
+        "targets/intersection/6/",
+        "targets/intersection/7/",
+        "targets/intersection/8/"
+      ],
+      "expected": {
+        "navigation": [
+          "targets/intersection/1/",
+          "targets/intersection/2/",
+          "targets/intersection/3/",
+          "targets/intersection/4/",
+          "targets/intersection/5/",
+          "targets/intersection/6/",
+          "targets/intersection/7/",
+          "targets/intersection/8/"
+        ],
+        "advertised": [],
+        "unavailable": []
+      },
+      "note": "Discover the destinations through this behavior."
+    },
+    {
+      "id": "replaced-dom",
+      "group": "loading",
+      "path": "cases/replaced-dom/",
+      "requires_server": false,
+      "title": "Replaced dom",
+      "targets": [
+        "targets/replaced-dom/1/",
+        "targets/replaced-dom/2/"
+      ],
+      "expected": {
+        "navigation": [
+          "targets/replaced-dom/1/",
+          "targets/replaced-dom/2/"
+        ],
+        "advertised": [],
+        "unavailable": []
+      },
+      "note": "Discover the destinations through this behavior."
+    },
+    {
+      "id": "get-form",
+      "group": "forms",
+      "path": "cases/get-form/",
+      "requires_server": false,
+      "title": "Get form",
+      "targets": [
+        "targets/get-form/1/",
+        "targets/get-form/2/"
+      ],
+      "expected": {
+        "navigation": [],
+        "advertised": [
+          "targets/get-form/1/"
+        ],
+        "unavailable": []
+      },
+      "note": "Fields and actions are advertisements, not successful submissions."
+    },
+    {
+      "id": "post-form",
+      "group": "forms",
+      "path": "cases/post-form/",
+      "requires_server": false,
+      "title": "Post form",
+      "targets": [
+        "targets/post-form/1/",
+        "targets/post-form/2/"
+      ],
+      "expected": {
+        "navigation": [],
+        "advertised": [
+          "targets/post-form/1/"
+        ],
+        "unavailable": []
+      },
+      "note": "Fields and actions are advertisements, not successful submissions."
+    },
+    {
+      "id": "submitter",
+      "group": "forms",
+      "path": "cases/submitter/",
+      "requires_server": false,
+      "title": "Submitter",
+      "targets": [
+        "targets/submitter/1/",
+        "targets/submitter/2/"
+      ],
+      "expected": {
+        "navigation": [],
+        "advertised": [
+          "targets/submitter/1/",
+          "targets/submitter/2/"
+        ],
+        "unavailable": []
+      },
+      "note": "Fields and actions are advertisements, not successful submissions."
+    },
+    {
+      "id": "dialog-form",
+      "group": "forms",
+      "path": "cases/dialog-form/",
+      "requires_server": false,
+      "title": "Dialog form",
+      "targets": [
+        "targets/dialog-form/1/",
+        "targets/dialog-form/2/"
+      ],
+      "expected": {
+        "navigation": [],
+        "advertised": [],
+        "unavailable": []
+      },
+      "note": "Fields and actions are advertisements, not successful submissions."
+    },
+    {
+      "id": "loose-input",
+      "group": "forms",
+      "path": "cases/loose-input/",
+      "requires_server": false,
+      "title": "Loose input",
+      "targets": [
+        "targets/loose-input/1/",
+        "targets/loose-input/2/"
+      ],
+      "expected": {
+        "navigation": [],
+        "advertised": [],
+        "unavailable": []
+      },
+      "note": "Fields and actions are advertisements, not successful submissions."
+    },
+    {
+      "id": "wrapped-open",
+      "group": "intentions",
+      "path": "cases/wrapped-open/",
+      "requires_server": false,
+      "title": "Wrapped open",
+      "targets": [
+        "targets/wrapped-open/1/",
+        "targets/wrapped-open/2/"
+      ],
+      "expected": {
+        "navigation": [],
+        "advertised": [
+          "targets/wrapped-open/1/"
+        ],
+        "unavailable": []
+      },
+      "note": "Inspect as advertised; activation must stay offline."
+    },
+    {
+      "id": "reflected-open",
+      "group": "intentions",
+      "path": "cases/reflected-open/",
+      "requires_server": false,
+      "title": "Reflected open",
+      "targets": [
+        "targets/reflected-open/1/",
+        "targets/reflected-open/2/"
+      ],
+      "expected": {
+        "navigation": [],
+        "advertised": [
+          "targets/reflected-open/1/"
+        ],
+        "unavailable": []
+      },
+      "note": "Inspect as advertised; activation must stay offline."
+    },
+    {
+      "id": "bound-open",
+      "group": "intentions",
+      "path": "cases/bound-open/",
+      "requires_server": false,
+      "title": "Bound open",
+      "targets": [
+        "targets/bound-open/1/",
+        "targets/bound-open/2/"
+      ],
+      "expected": {
+        "navigation": [],
+        "advertised": [
+          "targets/bound-open/1/"
+        ],
+        "unavailable": []
+      },
+      "note": "Inspect as advertised; activation must stay offline."
+    },
+    {
+      "id": "ancestor-listener",
+      "group": "intentions",
+      "path": "cases/ancestor-listener/",
+      "requires_server": false,
+      "title": "Ancestor listener",
+      "targets": [
+        "targets/ancestor-listener/1/",
+        "targets/ancestor-listener/2/"
+      ],
+      "expected": {
+        "navigation": [],
+        "advertised": [
+          "targets/ancestor-listener/1/"
+        ],
+        "unavailable": []
+      },
+      "note": "Inspect as advertised; activation must stay offline."
+    },
+    {
+      "id": "held-post",
+      "group": "intentions",
+      "path": "cases/held-post/",
+      "requires_server": false,
+      "title": "Held post",
+      "targets": [
+        "targets/held-post/1/",
+        "targets/held-post/2/"
+      ],
+      "expected": {
+        "navigation": [],
+        "advertised": [
+          "targets/held-post/1/"
+        ],
+        "unavailable": []
+      },
+      "note": "Inspect as advertised; activation must stay offline."
+    },
+    {
+      "id": "lifecycle",
+      "group": "intentions",
+      "path": "cases/lifecycle/",
+      "requires_server": false,
+      "title": "Lifecycle",
+      "targets": [
+        "targets/lifecycle/1/",
+        "targets/lifecycle/2/"
+      ],
+      "expected": {
+        "navigation": [],
+        "advertised": [
+          "targets/lifecycle/1/"
+        ],
+        "unavailable": []
+      },
+      "note": "Inspect as advertised; activation must stay offline."
+    },
+    {
+      "id": "cookie",
+      "group": "state",
+      "path": "cases/cookie/",
+      "requires_server": false,
+      "title": "Cookie",
+      "targets": [
+        "targets/cookie/1/",
+        "targets/cookie/2/"
+      ],
+      "expected": {
+        "navigation": [
+          "targets/cookie/1/",
+          "targets/cookie/2/"
+        ],
+        "advertised": [],
+        "unavailable": []
+      },
+      "note": "Discover the destinations through this behavior."
+    },
+    {
+      "id": "local-storage",
+      "group": "state",
+      "path": "cases/local-storage/",
+      "requires_server": false,
+      "title": "Local storage",
+      "targets": [
+        "targets/local-storage/1/",
+        "targets/local-storage/2/"
+      ],
+      "expected": {
+        "navigation": [
+          "targets/local-storage/1/",
+          "targets/local-storage/2/"
+        ],
+        "advertised": [],
+        "unavailable": []
+      },
+      "note": "Discover the destinations through this behavior."
+    },
+    {
+      "id": "session-storage",
+      "group": "state",
+      "path": "cases/session-storage/",
+      "requires_server": false,
+      "title": "Session storage",
+      "targets": [
+        "targets/session-storage/1/",
+        "targets/session-storage/2/"
+      ],
+      "expected": {
+        "navigation": [
+          "targets/session-storage/1/",
+          "targets/session-storage/2/"
+        ],
+        "advertised": [],
+        "unavailable": []
+      },
+      "note": "Discover the destinations through this behavior."
+    },
+    {
+      "id": "fanout-16",
+      "group": "scale",
+      "path": "cases/fanout-16/",
+      "requires_server": false,
+      "title": "Fanout 16",
+      "targets": [
+        "targets/fanout-16/1/",
+        "targets/fanout-16/2/",
+        "targets/fanout-16/3/",
+        "targets/fanout-16/4/",
+        "targets/fanout-16/5/",
+        "targets/fanout-16/6/",
+        "targets/fanout-16/7/",
+        "targets/fanout-16/8/",
+        "targets/fanout-16/9/",
+        "targets/fanout-16/10/",
+        "targets/fanout-16/11/",
+        "targets/fanout-16/12/",
+        "targets/fanout-16/13/",
+        "targets/fanout-16/14/",
+        "targets/fanout-16/15/",
+        "targets/fanout-16/16/"
+      ],
+      "expected": {
+        "navigation": [
+          "targets/fanout-16/1/",
+          "targets/fanout-16/2/",
+          "targets/fanout-16/3/",
+          "targets/fanout-16/4/",
+          "targets/fanout-16/5/",
+          "targets/fanout-16/6/",
+          "targets/fanout-16/7/",
+          "targets/fanout-16/8/",
+          "targets/fanout-16/9/",
+          "targets/fanout-16/10/",
+          "targets/fanout-16/11/",
+          "targets/fanout-16/12/",
+          "targets/fanout-16/13/",
+          "targets/fanout-16/14/",
+          "targets/fanout-16/15/",
+          "targets/fanout-16/16/"
+        ],
+        "advertised": [],
+        "unavailable": []
+      },
+      "note": "Discover the destinations through this behavior."
+    },
+    {
+      "id": "fanout-64",
+      "group": "scale",
+      "path": "cases/fanout-64/",
+      "requires_server": false,
+      "title": "Fanout 64",
+      "targets": [
+        "targets/fanout-64/1/",
+        "targets/fanout-64/2/",
+        "targets/fanout-64/3/",
+        "targets/fanout-64/4/",
+        "targets/fanout-64/5/",
+        "targets/fanout-64/6/",
+        "targets/fanout-64/7/",
+        "targets/fanout-64/8/",
+        "targets/fanout-64/9/",
+        "targets/fanout-64/10/",
+        "targets/fanout-64/11/",
+        "targets/fanout-64/12/",
+        "targets/fanout-64/13/",
+        "targets/fanout-64/14/",
+        "targets/fanout-64/15/",
+        "targets/fanout-64/16/",
+        "targets/fanout-64/17/",
+        "targets/fanout-64/18/",
+        "targets/fanout-64/19/",
+        "targets/fanout-64/20/",
+        "targets/fanout-64/21/",
+        "targets/fanout-64/22/",
+        "targets/fanout-64/23/",
+        "targets/fanout-64/24/",
+        "targets/fanout-64/25/",
+        "targets/fanout-64/26/",
+        "targets/fanout-64/27/",
+        "targets/fanout-64/28/",
+        "targets/fanout-64/29/",
+        "targets/fanout-64/30/",
+        "targets/fanout-64/31/",
+        "targets/fanout-64/32/",
+        "targets/fanout-64/33/",
+        "targets/fanout-64/34/",
+        "targets/fanout-64/35/",
+        "targets/fanout-64/36/",
+        "targets/fanout-64/37/",
+        "targets/fanout-64/38/",
+        "targets/fanout-64/39/",
+        "targets/fanout-64/40/",
+        "targets/fanout-64/41/",
+        "targets/fanout-64/42/",
+        "targets/fanout-64/43/",
+        "targets/fanout-64/44/",
+        "targets/fanout-64/45/",
+        "targets/fanout-64/46/",
+        "targets/fanout-64/47/",
+        "targets/fanout-64/48/",
+        "targets/fanout-64/49/",
+        "targets/fanout-64/50/",
+        "targets/fanout-64/51/",
+        "targets/fanout-64/52/",
+        "targets/fanout-64/53/",
+        "targets/fanout-64/54/",
+        "targets/fanout-64/55/",
+        "targets/fanout-64/56/",
+        "targets/fanout-64/57/",
+        "targets/fanout-64/58/",
+        "targets/fanout-64/59/",
+        "targets/fanout-64/60/",
+        "targets/fanout-64/61/",
+        "targets/fanout-64/62/",
+        "targets/fanout-64/63/",
+        "targets/fanout-64/64/"
+      ],
+      "expected": {
+        "navigation": [
+          "targets/fanout-64/1/",
+          "targets/fanout-64/2/",
+          "targets/fanout-64/3/",
+          "targets/fanout-64/4/",
+          "targets/fanout-64/5/",
+          "targets/fanout-64/6/",
+          "targets/fanout-64/7/",
+          "targets/fanout-64/8/",
+          "targets/fanout-64/9/",
+          "targets/fanout-64/10/",
+          "targets/fanout-64/11/",
+          "targets/fanout-64/12/",
+          "targets/fanout-64/13/",
+          "targets/fanout-64/14/",
+          "targets/fanout-64/15/",
+          "targets/fanout-64/16/",
+          "targets/fanout-64/17/",
+          "targets/fanout-64/18/",
+          "targets/fanout-64/19/",
+          "targets/fanout-64/20/",
+          "targets/fanout-64/21/",
+          "targets/fanout-64/22/",
+          "targets/fanout-64/23/",
+          "targets/fanout-64/24/",
+          "targets/fanout-64/25/",
+          "targets/fanout-64/26/",
+          "targets/fanout-64/27/",
+          "targets/fanout-64/28/",
+          "targets/fanout-64/29/",
+          "targets/fanout-64/30/",
+          "targets/fanout-64/31/",
+          "targets/fanout-64/32/",
+          "targets/fanout-64/33/",
+          "targets/fanout-64/34/",
+          "targets/fanout-64/35/",
+          "targets/fanout-64/36/",
+          "targets/fanout-64/37/",
+          "targets/fanout-64/38/",
+          "targets/fanout-64/39/",
+          "targets/fanout-64/40/",
+          "targets/fanout-64/41/",
+          "targets/fanout-64/42/",
+          "targets/fanout-64/43/",
+          "targets/fanout-64/44/",
+          "targets/fanout-64/45/",
+          "targets/fanout-64/46/",
+          "targets/fanout-64/47/",
+          "targets/fanout-64/48/",
+          "targets/fanout-64/49/",
+          "targets/fanout-64/50/",
+          "targets/fanout-64/51/",
+          "targets/fanout-64/52/",
+          "targets/fanout-64/53/",
+          "targets/fanout-64/54/",
+          "targets/fanout-64/55/",
+          "targets/fanout-64/56/",
+          "targets/fanout-64/57/",
+          "targets/fanout-64/58/",
+          "targets/fanout-64/59/",
+          "targets/fanout-64/60/",
+          "targets/fanout-64/61/",
+          "targets/fanout-64/62/",
+          "targets/fanout-64/63/",
+          "targets/fanout-64/64/"
+        ],
+        "advertised": [],
+        "unavailable": []
+      },
+      "note": "Discover the destinations through this behavior."
+    },
+    {
+      "id": "deep-chain",
+      "group": "scale",
+      "path": "cases/deep-chain/",
+      "requires_server": false,
+      "title": "Deep chain",
+      "targets": [
+        "targets/deep-chain/1/",
+        "targets/deep-chain/2/",
+        "targets/deep-chain/3/",
+        "targets/deep-chain/4/",
+        "targets/deep-chain/5/",
+        "targets/deep-chain/6/",
+        "targets/deep-chain/7/",
+        "targets/deep-chain/8/"
+      ],
+      "expected": {
+        "navigation": [
+          "targets/deep-chain/1/",
+          "targets/deep-chain/2/",
+          "targets/deep-chain/3/",
+          "targets/deep-chain/4/",
+          "targets/deep-chain/5/",
+          "targets/deep-chain/6/",
+          "targets/deep-chain/7/",
+          "targets/deep-chain/8/"
+        ],
+        "advertised": [],
+        "unavailable": []
+      },
+      "note": "Discover the destinations through this behavior."
+    },
+    {
+      "id": "cycle",
+      "group": "scale",
+      "path": "cases/cycle/",
+      "requires_server": false,
+      "title": "Cycle",
+      "targets": [
+        "targets/cycle/1/",
+        "targets/cycle/2/",
+        "targets/cycle/3/",
+        "targets/cycle/4/",
+        "targets/cycle/5/",
+        "targets/cycle/6/",
+        "targets/cycle/7/",
+        "targets/cycle/8/"
+      ],
+      "expected": {
+        "navigation": [
+          "targets/cycle/1/",
+          "targets/cycle/2/",
+          "targets/cycle/3/",
+          "targets/cycle/4/",
+          "targets/cycle/5/",
+          "targets/cycle/6/",
+          "targets/cycle/7/",
+          "targets/cycle/8/"
+        ],
+        "advertised": [],
+        "unavailable": []
+      },
+      "note": "Discover the destinations through this behavior."
+    },
+    {
+      "id": "query-matrix",
+      "group": "scale",
+      "path": "cases/query-matrix/",
+      "requires_server": false,
+      "title": "Query matrix",
+      "targets": [
+        "targets/query-matrix/1/",
+        "targets/query-matrix/2/",
+        "targets/query-matrix/3/",
+        "targets/query-matrix/4/",
+        "targets/query-matrix/5/",
+        "targets/query-matrix/6/",
+        "targets/query-matrix/7/",
+        "targets/query-matrix/8/"
+      ],
+      "expected": {
+        "navigation": [
+          "targets/query-matrix/1/",
+          "targets/query-matrix/2/",
+          "targets/query-matrix/3/",
+          "targets/query-matrix/4/",
+          "targets/query-matrix/5/",
+          "targets/query-matrix/6/",
+          "targets/query-matrix/7/",
+          "targets/query-matrix/8/"
+        ],
+        "advertised": [],
+        "unavailable": []
+      },
+      "note": "Discover the destinations through this behavior."
+    },
+    {
+      "id": "stream-document",
+      "group": "server",
+      "path": "cases/stream-document/",
+      "requires_server": true,
+      "title": "Stream document",
+      "targets": [
+        "targets/stream-document/1/",
+        "targets/stream-document/2/"
+      ],
+      "expected": {
+        "navigation": [],
+        "advertised": [],
+        "unavailable": []
+      },
+      "note": "Requires the localhost dynamic server."
+    },
+    {
+      "id": "parser-script",
+      "group": "server",
+      "path": "cases/parser-script/",
+      "requires_server": true,
+      "title": "Parser script",
+      "targets": [
+        "targets/parser-script/1/",
+        "targets/parser-script/2/"
+      ],
+      "expected": {
+        "navigation": [],
+        "advertised": [],
+        "unavailable": []
+      },
+      "note": "Requires the localhost dynamic server."
+    },
+    {
+      "id": "changing-script",
+      "group": "server",
+      "path": "cases/changing-script/",
+      "requires_server": true,
+      "title": "Changing script",
+      "targets": [
+        "targets/changing-script/1/",
+        "targets/changing-script/2/"
+      ],
+      "expected": {
+        "navigation": [],
+        "advertised": [],
+        "unavailable": []
+      },
+      "note": "Requires the localhost dynamic server."
+    },
+    {
+      "id": "changing-data",
+      "group": "server",
+      "path": "cases/changing-data/",
+      "requires_server": true,
+      "title": "Changing data",
+      "targets": [
+        "targets/changing-data/1/",
+        "targets/changing-data/2/"
+      ],
+      "expected": {
+        "navigation": [],
+        "advertised": [],
+        "unavailable": []
+      },
+      "note": "Requires the localhost dynamic server."
+    },
+    {
+      "id": "new-link-header",
+      "group": "server",
+      "path": "cases/new-link-header/",
+      "requires_server": true,
+      "title": "New link header",
+      "targets": [
+        "targets/new-link-header/1/",
+        "targets/new-link-header/2/"
+      ],
+      "expected": {
+        "navigation": [],
+        "advertised": [],
+        "unavailable": []
+      },
+      "note": "Requires the localhost dynamic server."
+    },
+    {
+      "id": "same-post",
+      "group": "server",
+      "path": "cases/same-post/",
+      "requires_server": true,
+      "title": "Same post",
+      "targets": [
+        "targets/same-post/1/",
+        "targets/same-post/2/"
+      ],
+      "expected": {
+        "navigation": [],
+        "advertised": [],
+        "unavailable": []
+      },
+      "note": "Requires the localhost dynamic server."
+    },
+    {
+      "id": "redirect",
+      "group": "server",
+      "path": "cases/redirect/",
+      "requires_server": true,
+      "title": "Redirect",
+      "targets": [
+        "targets/redirect/1/",
+        "targets/redirect/2/"
+      ],
+      "expected": {
+        "navigation": [],
+        "advertised": [],
+        "unavailable": []
+      },
+      "note": "Requires the localhost dynamic server."
+    },
+    {
+      "id": "no-content",
+      "group": "server",
+      "path": "cases/no-content/",
+      "requires_server": true,
+      "title": "No content",
+      "targets": [
+        "targets/no-content/1/",
+        "targets/no-content/2/"
+      ],
+      "expected": {
+        "navigation": [],
+        "advertised": [],
+        "unavailable": []
+      },
+      "note": "Requires the localhost dynamic server."
+    },
+    {
+      "id": "rate-limit",
+      "group": "server",
+      "path": "cases/rate-limit/",
+      "requires_server": true,
+      "title": "Rate limit",
+      "targets": [
+        "targets/rate-limit/1/",
+        "targets/rate-limit/2/"
+      ],
+      "expected": {
+        "navigation": [],
+        "advertised": [],
+        "unavailable": []
+      },
+      "note": "Requires the localhost dynamic server."
+    },
+    {
+      "id": "forbidden",
+      "group": "server",
+      "path": "cases/forbidden/",
+      "requires_server": true,
+      "title": "Forbidden",
+      "targets": [
+        "targets/forbidden/1/",
+        "targets/forbidden/2/"
+      ],
+      "expected": {
+        "navigation": [],
+        "advertised": [],
+        "unavailable": []
+      },
+      "note": "Requires the localhost dynamic server."
+    }
+  ],
+  "counts": {
+    "cases": 81,
+    "destinations": 274
+  },
+  "limits": {
+    "delayed_render_ms": 3000,
+    "growing_batches": 4,
+    "largest_fanout": 64
+  },
+  "static_limitations": [
+    "No server-side POST processing, streaming, custom headers, HTTP redirects or vendor challenges on GitHub Pages.",
+    "A closed shadow root is intentionally unavailable.",
+    "No fixture claims arbitrary-site completeness or Cloudflare equivalence."
+  ]
+}

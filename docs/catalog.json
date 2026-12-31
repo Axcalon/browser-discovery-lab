@@ -1,0 +1,750 @@
+{
+  "schema_version": 1,
+  "name": "Browser Discovery Lab",
+  "base": "./",
+  "cases": [
+    {
+      "id": "relative",
+      "group": "links",
+      "path": "cases/relative/",
+      "requires_server": false,
+      "title": "Relative",
+      "note": "Discover the destinations through this behavior.",
+      "target_count": 2
+    },
+    {
+      "id": "absolute",
+      "group": "links",
+      "path": "cases/absolute/",
+      "requires_server": false,
+      "title": "Absolute",
+      "note": "Discover the destinations through this behavior.",
+      "target_count": 2
+    },
+    {
+      "id": "query",
+      "group": "links",
+      "path": "cases/query/",
+      "requires_server": false,
+      "title": "Query",
+      "note": "Discover the destinations through this behavior.",
+      "target_count": 2
+    },
+    {
+      "id": "fragment",
+      "group": "links",
+      "path": "cases/fragment/",
+      "requires_server": false,
+      "title": "Fragment",
+      "note": "Discover the destinations through this behavior.",
+      "target_count": 2
+    },
+    {
+      "id": "unicode",
+      "group": "links",
+      "path": "cases/unicode/",
+      "requires_server": false,
+      "title": "Unicode",
+      "note": "Discover the destinations through this behavior.",
+      "target_count": 2
+    },
+    {
+      "id": "encoded",
+      "group": "links",
+      "path": "cases/encoded/",
+      "requires_server": false,
+      "title": "Encoded",
+      "note": "Discover the destinations through this behavior.",
+      "target_count": 2
+    },
+    {
+      "id": "base",
+      "group": "links",
+      "path": "cases/base/",
+      "requires_server": false,
+      "title": "Base",
+      "note": "Discover the destinations through this behavior.",
+      "target_count": 2
+    },
+    {
+      "id": "download",
+      "group": "links",
+      "path": "cases/download/",
+      "requires_server": false,
+      "title": "Download",
+      "note": "Discover the destinations through this behavior.",
+      "target_count": 2
+    },
+    {
+      "id": "duplicate",
+      "group": "links",
+      "path": "cases/duplicate/",
+      "requires_server": false,
+      "title": "Duplicate",
+      "note": "Discover the destinations through this behavior.",
+      "target_count": 2
+    },
+    {
+      "id": "details",
+      "group": "disclosure",
+      "path": "cases/details/",
+      "requires_server": false,
+      "title": "Details",
+      "note": "Discover the destinations through this behavior.",
+      "target_count": 2
+    },
+    {
+      "id": "menu",
+      "group": "disclosure",
+      "path": "cases/menu/",
+      "requires_server": false,
+      "title": "Menu",
+      "note": "Discover the destinations through this behavior.",
+      "target_count": 2
+    },
+    {
+      "id": "tabs",
+      "group": "disclosure",
+      "path": "cases/tabs/",
+      "requires_server": false,
+      "title": "Tabs",
+      "note": "Discover the destinations through this behavior.",
+      "target_count": 2
+    },
+    {
+      "id": "dialog",
+      "group": "disclosure",
+      "path": "cases/dialog/",
+      "requires_server": false,
+      "title": "Dialog",
+      "note": "Discover the destinations through this behavior.",
+      "target_count": 2
+    },
+    {
+      "id": "aria",
+      "group": "disclosure",
+      "path": "cases/aria/",
+      "requires_server": false,
+      "title": "Aria",
+      "note": "Discover the destinations through this behavior.",
+      "target_count": 2
+    },
+    {
+      "id": "delegated",
+      "group": "disclosure",
+      "path": "cases/delegated/",
+      "requires_server": false,
+      "title": "Delegated",
+      "note": "Discover the destinations through this behavior.",
+      "target_count": 2
+    },
+    {
+      "id": "double-click",
+      "group": "disclosure",
+      "path": "cases/double-click/",
+      "requires_server": false,
+      "title": "Double click",
+      "note": "Discover the destinations through this behavior.",
+      "target_count": 2
+    },
+    {
+      "id": "select",
+      "group": "disclosure",
+      "path": "cases/select/",
+      "requires_server": false,
+      "title": "Select",
+      "note": "Discover the destinations through this behavior.",
+      "target_count": 2
+    },
+    {
+      "id": "search",
+      "group": "disclosure",
+      "path": "cases/search/",
+      "requires_server": false,
+      "title": "Search",
+      "note": "Discover the destinations through this behavior.",
+      "target_count": 2
+    },
+    {
+      "id": "template",
+      "group": "disclosure",
+      "path": "cases/template/",
+      "requires_server": false,
+      "title": "Template",
+      "note": "Discover the destinations through this behavior.",
+      "target_count": 2
+    },
+    {
+      "id": "nested-menu",
+      "group": "disclosure",
+      "path": "cases/nested-menu/",
+      "requires_server": false,
+      "title": "Nested menu",
+      "note": "Discover the destinations through this behavior.",
+      "target_count": 2
+    },
+    {
+      "id": "hover",
+      "group": "disclosure",
+      "path": "cases/hover/",
+      "requires_server": false,
+      "title": "Hover",
+      "note": "Discover the destinations through this behavior.",
+      "target_count": 2
+    },
+    {
+      "id": "shadow",
+      "group": "components",
+      "path": "cases/shadow/",
+      "requires_server": false,
+      "title": "Shadow",
+      "note": "Discover the destinations through this behavior.",
+      "target_count": 2
+    },
+    {
+      "id": "nested-shadow",
+      "group": "components",
+      "path": "cases/nested-shadow/",
+      "requires_server": false,
+      "title": "Nested shadow",
+      "note": "Discover the destinations through this behavior.",
+      "target_count": 2
+    },
+    {
+      "id": "slotted",
+      "group": "components",
+      "path": "cases/slotted/",
+      "requires_server": false,
+      "title": "Slotted",
+      "note": "Discover the destinations through this behavior.",
+      "target_count": 2
+    },
+    {
+      "id": "closed-shadow",
+      "group": "components",
+      "path": "cases/closed-shadow/",
+      "requires_server": false,
+      "title": "Closed shadow",
+      "note": "Closed roots are an explicit coverage limit.",
+      "target_count": 2
+    },
+    {
+      "id": "custom-element",
+      "group": "components",
+      "path": "cases/custom-element/",
+      "requires_server": false,
+      "title": "Custom element",
+      "note": "Discover the destinations through this behavior.",
+      "target_count": 2
+    },
+    {
+      "id": "iframe",
+      "group": "frames",
+      "path": "cases/iframe/",
+      "requires_server": false,
+      "title": "Iframe",
+      "note": "Discover the destinations through this behavior.",
+      "target_count": 2
+    },
+    {
+      "id": "nested-iframe",
+      "group": "frames",
+      "path": "cases/nested-iframe/",
+      "requires_server": false,
+      "title": "Nested iframe",
+      "note": "Discover the destinations through this behavior.",
+      "target_count": 2
+    },
+    {
+      "id": "srcdoc",
+      "group": "frames",
+      "path": "cases/srcdoc/",
+      "requires_server": false,
+      "title": "Srcdoc",
+      "note": "Discover the destinations through this behavior.",
+      "target_count": 2
+    },
+    {
+      "id": "blank-frame",
+      "group": "frames",
+      "path": "cases/blank-frame/",
+      "requires_server": false,
+      "title": "Blank frame",
+      "note": "Discover the destinations through this behavior.",
+      "target_count": 2
+    },
+    {
+      "id": "shadow-frame",
+      "group": "frames",
+      "path": "cases/shadow-frame/",
+      "requires_server": false,
+      "title": "Shadow frame",
+      "note": "Discover the destinations through this behavior.",
+      "target_count": 2
+    },
+    {
+      "id": "hash-router",
+      "group": "routes",
+      "path": "cases/hash-router/",
+      "requires_server": false,
+      "title": "Hash router",
+      "note": "Discover the destinations through this behavior.",
+      "target_count": 2
+    },
+    {
+      "id": "push-state",
+      "group": "routes",
+      "path": "cases/push-state/",
+      "requires_server": false,
+      "title": "Push state",
+      "note": "Discover the destinations through this behavior.",
+      "target_count": 2
+    },
+    {
+      "id": "replace-state",
+      "group": "routes",
+      "path": "cases/replace-state/",
+      "requires_server": false,
+      "title": "Replace state",
+      "note": "Discover the destinations through this behavior.",
+      "target_count": 2
+    },
+    {
+      "id": "query-page",
+      "group": "routes",
+      "path": "cases/query-page/",
+      "requires_server": false,
+      "title": "Query page",
+      "note": "Discover the destinations through this behavior.",
+      "target_count": 2
+    },
+    {
+      "id": "query-sort",
+      "group": "routes",
+      "path": "cases/query-sort/",
+      "requires_server": false,
+      "title": "Query sort",
+      "note": "Discover the destinations through this behavior.",
+      "target_count": 2
+    },
+    {
+      "id": "query-search",
+      "group": "routes",
+      "path": "cases/query-search/",
+      "requires_server": false,
+      "title": "Query search",
+      "note": "Discover the destinations through this behavior.",
+      "target_count": 2
+    },
+    {
+      "id": "inline-json",
+      "group": "scripts",
+      "path": "cases/inline-json/",
+      "requires_server": false,
+      "title": "Inline json",
+      "note": "Discover the destinations through this behavior.",
+      "target_count": 2
+    },
+    {
+      "id": "external-script",
+      "group": "scripts",
+      "path": "cases/external-script/",
+      "requires_server": false,
+      "title": "External script",
+      "note": "Discover the destinations through this behavior.",
+      "target_count": 2
+    },
+    {
+      "id": "module-import",
+      "group": "scripts",
+      "path": "cases/module-import/",
+      "requires_server": false,
+      "title": "Module import",
+      "note": "Discover the destinations through this behavior.",
+      "target_count": 2
+    },
+    {
+      "id": "lazy-import",
+      "group": "scripts",
+      "path": "cases/lazy-import/",
+      "requires_server": false,
+      "title": "Lazy import",
+      "note": "Discover the destinations through this behavior.",
+      "target_count": 2
+    },
+    {
+      "id": "computed-import",
+      "group": "scripts",
+      "path": "cases/computed-import/",
+      "requires_server": false,
+      "title": "Computed import",
+      "note": "Discover the destinations through this behavior.",
+      "target_count": 2
+    },
+    {
+      "id": "fetch-json",
+      "group": "scripts",
+      "path": "cases/fetch-json/",
+      "requires_server": false,
+      "title": "Fetch json",
+      "note": "Discover the destinations through this behavior.",
+      "target_count": 2
+    },
+    {
+      "id": "xhr-json",
+      "group": "scripts",
+      "path": "cases/xhr-json/",
+      "requires_server": false,
+      "title": "Xhr json",
+      "note": "Discover the destinations through this behavior.",
+      "target_count": 2
+    },
+    {
+      "id": "fetch-xml",
+      "group": "scripts",
+      "path": "cases/fetch-xml/",
+      "requires_server": false,
+      "title": "Fetch xml",
+      "note": "Discover the destinations through this behavior.",
+      "target_count": 2
+    },
+    {
+      "id": "sitemap",
+      "group": "scripts",
+      "path": "cases/sitemap/",
+      "requires_server": false,
+      "title": "Sitemap",
+      "note": "Discover the destinations through this behavior.",
+      "target_count": 2
+    },
+    {
+      "id": "delayed",
+      "group": "loading",
+      "path": "cases/delayed/",
+      "requires_server": false,
+      "title": "Delayed",
+      "note": "Discover the destinations through this behavior.",
+      "target_count": 2
+    },
+    {
+      "id": "late-render",
+      "group": "loading",
+      "path": "cases/late-render/",
+      "requires_server": false,
+      "title": "Late render",
+      "note": "Discover the destinations through this behavior.",
+      "target_count": 2
+    },
+    {
+      "id": "load-more",
+      "group": "loading",
+      "path": "cases/load-more/",
+      "requires_server": false,
+      "title": "Load more",
+      "note": "Discover the destinations through this behavior.",
+      "target_count": 8
+    },
+    {
+      "id": "infinite-scroll",
+      "group": "loading",
+      "path": "cases/infinite-scroll/",
+      "requires_server": false,
+      "title": "Infinite scroll",
+      "note": "Discover the destinations through this behavior.",
+      "target_count": 8
+    },
+    {
+      "id": "intersection",
+      "group": "loading",
+      "path": "cases/intersection/",
+      "requires_server": false,
+      "title": "Intersection",
+      "note": "Discover the destinations through this behavior.",
+      "target_count": 8
+    },
+    {
+      "id": "replaced-dom",
+      "group": "loading",
+      "path": "cases/replaced-dom/",
+      "requires_server": false,
+      "title": "Replaced dom",
+      "note": "Discover the destinations through this behavior.",
+      "target_count": 2
+    },
+    {
+      "id": "get-form",
+      "group": "forms",
+      "path": "cases/get-form/",
+      "requires_server": false,
+      "title": "Get form",
+      "note": "Fields and actions are advertisements, not successful submissions.",
+      "target_count": 2
+    },
+    {
+      "id": "post-form",
+      "group": "forms",
+      "path": "cases/post-form/",
+      "requires_server": false,
+      "title": "Post form",
+      "note": "Fields and actions are advertisements, not successful submissions.",
+      "target_count": 2
+    },
+    {
+      "id": "submitter",
+      "group": "forms",
+      "path": "cases/submitter/",
+      "requires_server": false,
+      "title": "Submitter",
+      "note": "Fields and actions are advertisements, not successful submissions.",
+      "target_count": 2
+    },
+    {
+      "id": "dialog-form",
+      "group": "forms",
+      "path": "cases/dialog-form/",
+      "requires_server": false,
+      "title": "Dialog form",
+      "note": "Fields and actions are advertisements, not successful submissions.",
+      "target_count": 2
+    },
+    {
+      "id": "loose-input",
+      "group": "forms",
+      "path": "cases/loose-input/",
+      "requires_server": false,
+      "title": "Loose input",
+      "note": "Fields and actions are advertisements, not successful submissions.",
+      "target_count": 2
+    },
+    {
+      "id": "wrapped-open",
+      "group": "intentions",
+      "path": "cases/wrapped-open/",
+      "requires_server": false,
+      "title": "Wrapped open",
+      "note": "Inspect as advertised; activation must stay offline.",
+      "target_count": 2
+    },
+    {
+      "id": "reflected-open",
+      "group": "intentions",
+      "path": "cases/reflected-open/",
+      "requires_server": false,
+      "title": "Reflected open",
+      "note": "Inspect as advertised; activation must stay offline.",
+      "target_count": 2
+    },
+    {
+      "id": "bound-open",
+      "group": "intentions",
+      "path": "cases/bound-open/",
+      "requires_server": false,
+      "title": "Bound open",
+      "note": "Inspect as advertised; activation must stay offline.",
+      "target_count": 2
+    },
+    {
+      "id": "ancestor-listener",
+      "group": "intentions",
+      "path": "cases/ancestor-listener/",
+      "requires_server": false,
+      "title": "Ancestor listener",
+      "note": "Inspect as advertised; activation must stay offline.",
+      "target_count": 2
+    },
+    {
+      "id": "held-post",
+      "group": "intentions",
+      "path": "cases/held-post/",
+      "requires_server": false,
+      "title": "Held post",
+      "note": "Inspect as advertised; activation must stay offline.",
+      "target_count": 2
+    },
+    {
+      "id": "lifecycle",
+      "group": "intentions",
+      "path": "cases/lifecycle/",
+      "requires_server": false,
+      "title": "Lifecycle",
+      "note": "Inspect as advertised; activation must stay offline.",
+      "target_count": 2
+    },
+    {
+      "id": "cookie",
+      "group": "state",
+      "path": "cases/cookie/",
+      "requires_server": false,
+      "title": "Cookie",
+      "note": "Discover the destinations through this behavior.",
+      "target_count": 2
+    },
+    {
+      "id": "local-storage",
+      "group": "state",
+      "path": "cases/local-storage/",
+      "requires_server": false,
+      "title": "Local storage",
+      "note": "Discover the destinations through this behavior.",
+      "target_count": 2
+    },
+    {
+      "id": "session-storage",
+      "group": "state",
+      "path": "cases/session-storage/",
+      "requires_server": false,
+      "title": "Session storage",
+      "note": "Discover the destinations through this behavior.",
+      "target_count": 2
+    },
+    {
+      "id": "fanout-16",
+      "group": "scale",
+      "path": "cases/fanout-16/",
+      "requires_server": false,
+      "title": "Fanout 16",
+      "note": "Discover the destinations through this behavior.",
+      "target_count": 16
+    },
+    {
+      "id": "fanout-64",
+      "group": "scale",
+      "path": "cases/fanout-64/",
+      "requires_server": false,
+      "title": "Fanout 64",
+      "note": "Discover the destinations through this behavior.",
+      "target_count": 64
+    },
+    {
+      "id": "deep-chain",
+      "group": "scale",
+      "path": "cases/deep-chain/",
+      "requires_server": false,
+      "title": "Deep chain",
+      "note": "Discover the destinations through this behavior.",
+      "target_count": 8
+    },
+    {
+      "id": "cycle",
+      "group": "scale",
+      "path": "cases/cycle/",
+      "requires_server": false,
+      "title": "Cycle",
+      "note": "Discover the destinations through this behavior.",
+      "target_count": 8
+    },
+    {
+      "id": "query-matrix",
+      "group": "scale",
+      "path": "cases/query-matrix/",
+      "requires_server": false,
+      "title": "Query matrix",
+      "note": "Discover the destinations through this behavior.",
+      "target_count": 8
+    },
+    {
+      "id": "stream-document",
+      "group": "server",
+      "path": "cases/stream-document/",
+      "requires_server": true,
+      "title": "Stream document",
+      "note": "Requires the localhost dynamic server.",
+      "target_count": 2
+    },
+    {
+      "id": "parser-script",
+      "group": "server",
+      "path": "cases/parser-script/",
+      "requires_server": true,
+      "title": "Parser script",
+      "note": "Requires the localhost dynamic server.",
+      "target_count": 2
+    },
+    {
+      "id": "changing-script",
+      "group": "server",
+      "path": "cases/changing-script/",
+      "requires_server": true,
+      "title": "Changing script",
+      "note": "Requires the localhost dynamic server.",
+      "target_count": 2
+    },
+    {
+      "id": "changing-data",
+      "group": "server",
+      "path": "cases/changing-data/",
+      "requires_server": true,
+      "title": "Changing data",
+      "note": "Requires the localhost dynamic server.",
+      "target_count": 2
+    },
+    {
+      "id": "new-link-header",
+      "group": "server",
+      "path": "cases/new-link-header/",
+      "requires_server": true,
+      "title": "New link header",
+      "note": "Requires the localhost dynamic server.",
+      "target_count": 2
+    },
+    {
+      "id": "same-post",
+      "group": "server",
+      "path": "cases/same-post/",
+      "requires_server": true,
+      "title": "Same post",
+      "note": "Requires the localhost dynamic server.",
+      "target_count": 2
+    },
+    {
+      "id": "redirect",
+      "group": "server",
+      "path": "cases/redirect/",
+      "requires_server": true,
+      "title": "Redirect",
+      "note": "Requires the localhost dynamic server.",
+      "target_count": 2
+    },
+    {
+      "id": "no-content",
+      "group": "server",
+      "path": "cases/no-content/",
+      "requires_server": true,
+      "title": "No content",
+      "note": "Requires the localhost dynamic server.",
+      "target_count": 2
+    },
+    {
+      "id": "rate-limit",
+      "group": "server",
+      "path": "cases/rate-limit/",
+      "requires_server": true,
+      "title": "Rate limit",
+      "note": "Requires the localhost dynamic server.",
+      "target_count": 2
+    },
+    {
+      "id": "forbidden",
+      "group": "server",
+      "path": "cases/forbidden/",
+      "requires_server": true,
+      "title": "Forbidden",
+      "note": "Requires the localhost dynamic server.",
+      "target_count": 2
+    }
+  ],
+  "counts": {
+    "cases": 81,
+    "destinations": 274
+  },
+  "limits": {
+    "delayed_render_ms": 3000,
+    "growing_batches": 4,
+    "largest_fanout": 64
+  },
+  "static_limitations": [
+    "No server-side POST processing, streaming, custom headers, HTTP redirects or vendor challenges on GitHub Pages.",
+    "A closed shadow root is intentionally unavailable.",
+    "No fixture claims arbitrary-site completeness or Cloudflare equivalence."
+  ]
+}

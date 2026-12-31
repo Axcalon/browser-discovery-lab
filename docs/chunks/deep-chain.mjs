@@ -1,0 +1,1 @@
+export const links=["targets/deep-chain/1/", "targets/deep-chain/2/", "targets/deep-chain/3/", "targets/deep-chain/4/", "targets/deep-chain/5/", "targets/deep-chain/6/", "targets/deep-chain/7/", "targets/deep-chain/8/"];
