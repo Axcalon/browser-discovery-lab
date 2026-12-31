@@ -436,6 +436,15 @@
       "target_count": 2
     },
     {
+      "id": "late-render-control",
+      "group": "loading",
+      "path": "cases/late-render-control/",
+      "requires_server": false,
+      "title": "Late render control",
+      "note": "Discover the destinations through this behavior.",
+      "target_count": 3
+    },
+    {
       "id": "load-more",
       "group": "loading",
       "path": "cases/load-more/",
@@ -616,6 +625,15 @@
       "target_count": 64
     },
     {
+      "id": "fanout-160",
+      "group": "scale",
+      "path": "cases/fanout-160/",
+      "requires_server": false,
+      "title": "Fanout 160",
+      "note": "Discover the destinations through this behavior.",
+      "target_count": 160
+    },
+    {
       "id": "deep-chain",
       "group": "scale",
       "path": "cases/deep-chain/",
@@ -734,13 +752,13 @@
     }
   ],
   "counts": {
-    "cases": 81,
-    "destinations": 274
+    "cases": 83,
+    "destinations": 437
   },
   "limits": {
     "delayed_render_ms": 3000,
     "growing_batches": 4,
-    "largest_fanout": 64
+    "largest_fanout": 160
   },
   "static_limitations": [
     "No server-side POST processing, streaming, custom headers, HTTP redirects or vendor challenges on GitHub Pages.",

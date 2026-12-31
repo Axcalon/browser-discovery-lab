@@ -60,6 +60,51 @@ class RealBrowser(unittest.TestCase):
                 self.page.frame_locator('#fixture iframe').locator('a').wait_for(timeout=10000)
                 self.assertTrue(self.page.frame_locator('#fixture iframe').locator('a').get_attribute('href').startswith('/targets/'))
 
+    def test_delayed_dom_survives_disclosure_in_another_page(self):
+        case = next(item for item in self.catalog['cases'] if item['id'] == 'late-render-control')
+        expected = [self.server.origin + target for target in case['targets']]
+        live = self.context.new_page()
+        copy = self.context.new_page()
+        try:
+            live.goto(self.server.origin + case['path'])
+            live.wait_for_function("document.documentElement.dataset.fixtureReady === 'true'")
+            self.assertEqual(live.locator('#fixture a').count(), 0)
+            copy.goto(self.server.origin + case['path'])
+            copy.wait_for_function("document.documentElement.dataset.fixtureReady === 'true'")
+            copy.locator('#fixture button').click()
+            self.assertEqual(copy.locator('#fixture a').evaluate_all('(nodes) => nodes.map(n => n.href)'), expected[:1])
+            copy.locator('#fixture button').click()
+            self.assertEqual(copy.locator('#fixture a').count(), 1)
+            # Natural timers run independently; no injected reveal or shortened delay.
+            live.wait_for_function("document.querySelectorAll('#fixture a').length === 2", timeout=7000)
+            self.assertEqual(live.locator('#fixture a').evaluate_all('(nodes) => nodes.map(n => n.href)'), expected[1:])
+            copy.wait_for_function("document.querySelectorAll('#fixture a').length === 3", timeout=7000)
+            self.assertEqual(copy.locator('#fixture a').evaluate_all('(nodes) => nodes.map(n => n.href)'), expected)
+            # A first disclosure after the timer still reveals its distinct target once.
+            live.locator('#fixture button').click()
+            live.locator('#fixture button').click()
+            self.assertCountEqual(live.locator('#fixture a').evaluate_all('(nodes) => nodes.map(n => n.href)'), expected)
+            for destination in expected:
+                response = self.context.request.get(destination)
+                self.assertEqual(response.status, 200)
+        finally:
+            copy.close()
+            live.close()
+
+    def test_large_fanout_exposes_all_ordinary_destinations(self):
+        case = next(item for item in self.catalog['cases'] if item['id'] == 'fanout-160')
+        self.page.goto(self.server.origin + case['path'])
+        self.page.wait_for_function("document.documentElement.dataset.fixtureReady === 'true'")
+        self.assertEqual(self.page.locator('#fixture a').evaluate_all('(nodes) => nodes.map(n => n.href)'),
+                         [self.server.origin + target for target in case['targets']])
+        for index in (0, 79, 159):
+            response = self.page.goto(self.server.origin + case['targets'][index])
+            self.assertEqual(response.status, 200)
+            self.assertEqual(self.page.locator('header a').count(), 1)
+            self.assertEqual(self.page.locator('header span').count(), 1)
+            self.assertEqual(self.page.locator('header a').get_attribute('href'), '../../../')
+            self.assertEqual(self.page.locator('script').count(), 0)
+
     def test_all_cases_load_and_positive_disclosures_work(self):
         for case in self.catalog['cases']:
             with self.subTest(case=case['id']):
