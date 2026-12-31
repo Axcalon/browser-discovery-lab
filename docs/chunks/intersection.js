@@ -1,0 +1,1 @@
+globalThis.fixtureLinks=["targets/intersection/1/", "targets/intersection/2/", "targets/intersection/3/", "targets/intersection/4/", "targets/intersection/5/", "targets/intersection/6/", "targets/intersection/7/", "targets/intersection/8/"];
