@@ -146,6 +146,14 @@ if (kind) {
         reveal(box, [...new DOMParser().parseFromString(text, 'application/xml').querySelectorAll('link')].map(n => n.textContent));
         if (kind === 'sitemap') box.append(anchor('sitemap.xml', 'Sitemap')); break;}
       case 'delayed': case 'late-render': setTimeout(() => reveal(), kind === 'delayed' ? 350 : 3000); break;
+      case 'late-render-control': {
+        let shown = false;
+        control('Show immediate destination', () => {
+          if (!shown) {shown = true; reveal(box, targets.slice(0, 1));}
+        });
+        setTimeout(() => reveal(box, targets.slice(1)), 3000);
+        break;
+      }
       case 'load-more': grow(); break;
       case 'infinite-scroll': grow(true); break;
       case 'intersection': grow(false, true); break;
@@ -164,7 +172,7 @@ if (kind) {
         const name = 'browser_lab_visitor'; if (kind === 'cookie') document.cookie = `${name}=present; Path=${ROOT.pathname}; SameSite=Lax`;
         else (kind === 'local-storage' ? localStorage : sessionStorage).setItem(name, 'present'); control('Show details'); break;
       }
-      case 'fanout-16': case 'fanout-64': case 'query-matrix': reveal(); break;
+      case 'fanout-16': case 'fanout-64': case 'fanout-160': case 'query-matrix': reveal(); break;
       case 'deep-chain': case 'cycle': reveal(box, [targets[0]]); break;
       case 'stream-document': case 'parser-script': {const iframe = el('iframe', '', {title: 'Dynamic readiness fixture', src: url(`dynamic/${kind}`)}); box.append(iframe); break;}
       case 'changing-script': {const script = el('script', '', {src: url('dynamic/bundle.js')}); box.append(script); control('Show details'); break;}

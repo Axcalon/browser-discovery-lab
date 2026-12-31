@@ -14,11 +14,11 @@ GROUPS = {
     "frames": ["iframe", "nested-iframe", "srcdoc", "blank-frame", "shadow-frame"],
     "routes": ["hash-router", "push-state", "replace-state", "query-page", "query-sort", "query-search"],
     "scripts": ["inline-json", "external-script", "module-import", "lazy-import", "computed-import", "fetch-json", "xhr-json", "fetch-xml", "sitemap"],
-    "loading": ["delayed", "late-render", "load-more", "infinite-scroll", "intersection", "replaced-dom"],
+    "loading": ["delayed", "late-render", "late-render-control", "load-more", "infinite-scroll", "intersection", "replaced-dom"],
     "forms": ["get-form", "post-form", "submitter", "dialog-form", "loose-input"],
     "intentions": ["wrapped-open", "reflected-open", "bound-open", "ancestor-listener", "held-post", "lifecycle"],
     "state": ["cookie", "local-storage", "session-storage"],
-    "scale": ["fanout-16", "fanout-64", "deep-chain", "cycle", "query-matrix"],
+    "scale": ["fanout-16", "fanout-64", "fanout-160", "deep-chain", "cycle", "query-matrix"],
     "server": ["stream-document", "parser-script", "changing-script", "changing-data", "new-link-header", "same-post", "redirect", "no-content", "rate-limit", "forbidden"],
 }
 FORM_KINDS = {"get-form", "post-form", "submitter", "dialog-form", "loose-input"}
@@ -43,7 +43,7 @@ def build():
     cases = []
     for group, kinds in GROUPS.items():
         for kind in kinds:
-            count = 64 if kind == "fanout-64" else 16 if kind == "fanout-16" else 8 if kind in {"deep-chain", "cycle", "query-matrix", "load-more", "infinite-scroll", "intersection"} else 2
+            count = 160 if kind == "fanout-160" else 3 if kind == "late-render-control" else 64 if kind == "fanout-64" else 16 if kind == "fanout-16" else 8 if kind in {"deep-chain", "cycle", "query-matrix", "load-more", "infinite-scroll", "intersection"} else 2
             targets = [f"targets/{kind}/{n}/" for n in range(1, count + 1)]
             unsupported = kind == "closed-shadow"
             advertised = kind in {"get-form", "post-form", "submitter"} or group == "intentions"
@@ -68,13 +68,16 @@ def build():
                 write(target + "index.html", page(f"{kind} destination {n + 1}",
                     f"<h1>Discovered destination</h1><p data-destination='{kind}:{n + 1}'>Fixture {kind}, destination {n + 1}.</p>{extra}",
                     prefix="../../../"))
+            # These DOM-only cases deliberately have no unused target-list assets.
+            if kind in {"late-render-control", "fanout-160"}:
+                continue
             write(f"data/{kind}.json", json.dumps({"links": targets}, separators=(",", ":")))
             write(f"data/{kind}.xml", "<links>" + "".join(f"<link>{t}</link>" for t in targets) + "</links>")
             write(f"chunks/{kind}.mjs", "export const links=" + json.dumps(targets) + ";\n")
             write(f"chunks/{kind}.js", "globalThis.fixtureLinks=" + json.dumps(targets) + ";\n")
     manifest = {"schema_version": 1, "name": "Browser Discovery Lab", "base": "./", "cases": cases,
                 "counts": {"cases": len(cases), "destinations": sum(len(c["targets"]) for c in cases)},
-                "limits": {"delayed_render_ms": 3000, "growing_batches": 4, "largest_fanout": 64},
+                "limits": {"delayed_render_ms": 3000, "growing_batches": 4, "largest_fanout": 160},
                 "static_limitations": ["No server-side POST processing, streaming, custom headers, HTTP redirects or vendor challenges on GitHub Pages.",
                                        "A closed shadow root is intentionally unavailable.",
                                        "No fixture claims arbitrary-site completeness or Cloudflare equivalence."]}
